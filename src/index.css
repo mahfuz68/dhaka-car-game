@@ -1,0 +1,3 @@
+*{box-sizing:border-box} html,body,#root{height:100%;margin:0}
+body{font-family:Inter,system-ui,-apple-system,"Noto Sans Bengali","Segoe UI",sans-serif;color:#14312a;background:#cfe8bd;-webkit-tap-highlight-color:transparent}
+button{font-family:inherit;cursor:pointer}
